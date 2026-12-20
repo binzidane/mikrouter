@@ -22,5 +22,5 @@
 ## خطوات التشغيل
 ```bash
 flutter pub get
-flutter run -d 152fc803319d
+flutter run 
 ```
