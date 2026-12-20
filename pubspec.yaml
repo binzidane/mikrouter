@@ -1,0 +1,35 @@
+name: mikrotik_voucher_app
+description: تطبيق احترافي متكامل لإدارة وتوليد وطباعة كروت المايكروتك (Hotspot & User Manager) للإصدارين 6 و 7.
+publish_to: 'none'
+version: 4.0.0+5
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  crypto: ^3.0.3
+  provider: ^6.1.2
+  sqflite: ^2.3.3
+  path: ^1.9.0
+  path_provider: ^2.1.4
+  pdf: ^3.11.1
+  printing: ^5.13.2
+  google_fonts: ^6.2.1
+  qr_flutter: ^4.1.0
+  image_picker: ^1.1.2
+  print_bluetooth_thermal: ^1.1.4
+  esc_pos_utils_plus: ^2.0.4
+  image: ^4.2.0
+  share_plus: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
