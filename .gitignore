@@ -46,3 +46,78 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.cache
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.vscode/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_整合
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+android/**/gradle-wrapper.jar
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+
+# Signing & Secrets (مهم جداً لأمان الراوتر والمفاتيح)
+*.jks
+*.keystore
+*.p12
+*.key
+*.pem
+.env
+.env.*
+*secret*
+*credentials*
+google-services.json
+firebase_options.dart
+
+# RouterOS / Backups / Thermal exports (إن وُجدت داخل مجلد المشروع)
+*.rsc
+*.backup
+*.tar.gz
+*.zip
+*.pdf
+*.db
+*.sqlite
+*.sqlite3
+
+# Python / Docker (إذا كان لديك مجلد أدوات أو بوت مرافق)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
